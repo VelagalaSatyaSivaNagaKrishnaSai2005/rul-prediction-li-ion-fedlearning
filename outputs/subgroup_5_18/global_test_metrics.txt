@@ -1,0 +1,2 @@
+Global Test MAE: 0.1218
+Global Test RMSE: 0.1856
